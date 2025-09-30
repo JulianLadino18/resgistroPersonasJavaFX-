@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.taller2tabladatos.HelloController">
+   <children>
+      <HBox layoutX="24.0" layoutY="25.0" prefHeight="25.0" prefWidth="300.0" spacing="5.0">
+         <children>
+            <Label prefHeight="25.0" prefWidth="70.0" text="Nombre:">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtNombre" prefHeight="25.0" prefWidth="200.0" />
+         </children>
+      </HBox>
+      <HBox layoutX="24.0" layoutY="60.0" prefHeight="25.0" prefWidth="300.0" spacing="5.0">
+         <children>
+            <Label prefHeight="25.0" prefWidth="70.0" text="Sexo:">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtSexo" prefHeight="25.0" prefWidth="200.0" />
+         </children>
+      </HBox>
+      <HBox layoutX="24.0" layoutY="95.0" prefHeight="25.0" prefWidth="300.0" spacing="5.0">
+         <children>
+            <Label prefHeight="25.0" prefWidth="70.0" text="Ciudad:">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtCiudad" prefHeight="25.0" prefWidth="200.0" />
+         </children>
+      </HBox>
+      <Button fx:id="btnVerDatos" layoutX="267.0" layoutY="136.0" mnemonicParsing="false" onAction="#setBtnVerDatos" prefHeight="25.0" prefWidth="231.0" text="Ver Datos" />
+      <Button fx:id="btnGuardar" layoutX="24.0" layoutY="136.0" mnemonicParsing="false" onAction="#btnGuardar" prefHeight="25.0" prefWidth="231.0" text="Guardar" />
+      <TableView fx:id="tabDatos" layoutX="24.0" layoutY="171.0" prefHeight="200.0" prefWidth="552.0">
+        <columns>
+          <TableColumn fx:id="colNombre" prefWidth="160.0" text="Nombre" />
+            <TableColumn fx:id="colSexo" prefWidth="125.0" text="Sexo" />
+            <TableColumn fx:id="colCiudad" prefWidth="195.0" text="Ciudad" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
